@@ -1,0 +1,1199 @@
+
+body{
+    font-family: 'Arial', sans-serif;
+    height: 10vh;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensures the body takes full viewport height */
+    margin: 0; /* Removes default margin */
+background-color: rgb(244, 244, 244);
+box-sizing: border-box;
+
+}
+/* Navbar Container */
+/* Navbar */
+.navbar {
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px 20px;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    align-items: center;
+    position: sticky; /* Or fixed, depending on your need */
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+    background-color: #fff;
+    width: 100%;
+}
+
+/* Navbar Brand Logo */
+#navbarLogo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#navbarLogo img {
+    width: 190px;
+    height: auto;
+}
+
+/* Navbar Links */
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+    justify-content: space-between; /* Adjust as needed */
+}
+
+#leftItems {
+    justify-content: flex-start;
+}
+
+#rightItems {
+    justify-content: flex-end;
+}
+
+/* Additional Adjustments */
+.nav-item {
+    margin: 0 15px;
+}
+
+.navbar-nav .nav-link {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    text-align: center;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #FF5722;
+}
+
+/* Remove Extra Margin */
+#navbarContent {
+    margin: 0; /* Ensure no unwanted shifts */
+}
+
+/* Button Container */
+.button-container {
+    display: flex;
+    justify-content: center;
+    margin-top: -2px;
+}
+
+.custom-btn {
+    font-size: 0.95rem;
+    padding: 4px 14px;
+    border-radius: 5px;
+    background-color: #FF5722;
+    border: 2px solid #FF5722;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Hover Effect */
+.custom-btn:hover {
+    background-color: #E64A19;
+    transform: scale(1.05);
+    border-color: #E64A19;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .navbar-nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar-nav .nav-item {
+        margin: 10px 0;
+    }
+
+    .navbar-nav .nav-link {
+        font-size: 1rem;
+    }
+
+    #navbarLogo img {
+        width: 40px;
+    }
+
+    .custom-btn {
+        font-size: 0.85rem;
+        padding: 5px 12px;
+    }
+}
+
+    
+
+
+
+
+
+/* Section 1 */
+
+    
+    .video-container {
+        position: relative;
+        width: 100%;
+        height: 710px;
+        overflow: hidden;
+    }
+    
+    .video-container video {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: auto;
+        height: auto;
+        transform: translate(-50%, -50%);
+        object-fit: cover;
+        pointer-events: none;
+        filter: blur(4px);
+
+    }
+    
+
+    .overlay-content {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        z-index: 2; /* Ensure content is on top of the video */
+        color: white;
+    }
+    
+    .overlay-text {
+        margin-bottom: 20px; /* Space between the text and button */
+    }
+    
+    .overlay-text h3 {
+        font-size: 2.5rem;  /* Larger font size for the first part */
+        font-weight: bold;
+        margin-bottom: 0;   /* Remove extra margin for the h3 */
+        white-space: nowrap; /* Prevents text from breaking into multiple lines */
+    }
+    
+    .overlay-text p {
+        font-size: 1.2rem;  
+        font-weight: 500;
+        margin-top: 10px; 
+    }
+
+    .overlay-text .line {
+        margin: 40px auto; /* Space above and below the line */
+        width: 50%; /* Line width */
+        height: 2px; /* Line thickness */
+        background-color: #FFBF61; /* Line color */
+    }
+    
+    /* Rent Now Button Styling */
+.custom-rent-btn {
+    font-size: 0.95rem; /* Slightly smaller font size */
+    padding: 16px 28px; /* Slightly reduced padding */
+    border-radius: 5px;
+    background-color: #FF5722;
+    border: 2px solid #FF5722;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 0 auto; /* Centers the button horizontally */
+    /* Remove the fixed margin-left for responsive centering */
+}
+
+/* Hover Effect */
+.custom-rent-btn:hover {
+    background-color: #E64A19; /* Slightly darker */
+    transform: scale(1.05);
+    border-color: #E64A19;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+    .custom-rent-btn {
+        font-size: 1.05rem; /* Slightly bigger on larger screens */
+        padding: 8px 22px;
+    }
+}
+
+@media (max-width: 576px) {
+    .custom-rent-btn {
+        font-size: 0.85rem; /* Slightly smaller on smaller screens */
+        padding: 5px 12px;
+    }
+}
+
+    
+    /* Responsive Styles */
+    @media (max-width: 768px) {
+        .overlay-text h3 {
+            font-size: 1.6rem; /* Adjust heading font size for smaller screens */
+            white-space: normal; /* Allow text wrapping */
+        }
+    
+        .overlay-text p {
+            font-size: 1rem; /* Adjust paragraph font size */
+        }
+    
+        #rent-btn {
+            font-size: 1rem; /* Reduce button text size */
+            padding: 10px 20px; /* Adjust padding for smaller screens */
+            top: 140%; /* Push button slightly further down */
+        }
+    }
+    
+    @media (max-width: 480px) {
+        .overlay-text h3 {
+            font-size: 1.5rem; /* Further reduce heading size for mobile */
+        }
+    
+        .overlay-text p {
+            font-size: 0.9rem; /* Reduce paragraph font size */
+        }
+    
+        #rent-btn {
+            font-size: 0.9rem; /* Further reduce button text size */
+            padding: 8px 16px; /* Adjust padding for smaller devices */
+        }
+    }
+    
+    
+
+
+
+
+
+
+
+
+
+
+     /* Section 2 */
+
+
+     .special-cars h2 {
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: #333;
+        margin-top: 30px;
+    }
+    
+    /* Card Styling */
+.card-toggle {
+    margin-top: 50px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out, opacity 0.8s ease-in-out;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    opacity: 0; /* Cards start with opacity 0 */
+    transform: translateY(50px); /* Cards start off-screen */
+    z-index: 1;
+    
+}
+
+/* When the card comes into view */
+.card-toggle.show {
+    opacity: 1;
+    transform: translateY(0); /* Slide in */
+}
+
+/* Hover effect */
+.card-toggle:hover {
+    transform: translateY(-10px) scale(1.02); /* Slightly lift and scale up */
+    z-index: 10; /* Bring the card to the front */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); /* Larger shadow */
+}
+
+.card-toggle:not(:hover) {
+    transform: translateY(0);
+    z-index: 1;
+}
+
+/* Card Image Styling */
+.card-toggle-img-top {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card img {
+    height: 400px; /* Set a consistent height */
+    object-fit: cover; /* Ensures the image maintains aspect ratio */
+    width: 100%; /* Makes sure images fill the width of the container */
+}
+
+/* Hidden content that appears when card is in view */
+.hidden-content {
+    position: absolute;
+    bottom: -100%; /* Start off-screen */
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.45); /* Dark overlay */
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    display: block;
+    opacity: 0;
+    transition: all 0.5s ease-in-out; /* Smooth transition */
+    box-sizing: border-box;
+}
+
+/* When the card becomes active (in view) */
+.card.active .hidden-content {
+    bottom: 0; /* Slide up to its position */
+    opacity: 1; /* Fade in */
+}
+
+/* Card Body Styling */
+.hidden-content {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card Title */
+.card-toggle h5 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Card Description */
+.card-body p {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+/* Rent Now Button Styling */
+.card-body .custom-rent-btn {
+    font-size: 0.95rem; /* Slightly smaller font size */
+    padding: 16px 28px; /* Slightly reduced padding */
+    border-radius: 5px;
+    background-color: #FF5722;
+    border: 2px solid #FF5722;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 0 auto; /* Center the button horizontally */
+    text-decoration: none; /* Remove underline */
+    margin-bottom: 10px;
+}
+
+/* Hover Effect */
+.card-body .custom-rent-btn:hover {
+    background-color: #E64A19; /* Slightly darker */
+    transform: scale(1.05);
+    border-color: #E64A19;
+}
+
+/* Focus Effect */
+.card-body .custom-rent-btn:focus {
+    outline: none;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+    .card-body .custom-rent-btn {
+        font-size: 1.05rem; /* Slightly bigger on larger screens */
+        padding: 8px 22px;
+        
+        
+    }
+
+
+    
+}
+
+@media (max-width: 576px) {
+    .card-body .custom-rent-btn {
+        font-size: 0.85rem; /* Slightly smaller on smaller screens */
+        padding: 5px 12px;
+    }
+}
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    /* Section 3 " Why u chosse us " */
+
+
+/* Overall section styling */
+.why-choose-us {
+    background-color: #d6dadd; /* Light background */
+    padding: 50px 20px;
+}
+
+.why-choose-us .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+
+.why-choose-us .section-title {
+    color: #333;
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+    font-weight: bold;
+    white-space: nowrap; /* Ensures the title stays in one line */
+}
+
+/* Features */
+.features {
+    display: flex;
+    justify-content: flex-start; /* Align items to the left */
+    gap: 40px; /* Adjust gap between items */
+    flex-wrap: wrap; /* Ensure items wrap if necessary */
+    padding: 0 20px; /* Add some padding to the container */
+}
+
+
+
+
+.feature-item {
+    display: flex;
+    align-items: flex-start; /* Align content at the top */
+    gap: 20px;
+    flex: 1 1 calc(25% - 40px); /* 4 equal columns with more space */
+    min-width: 280px; /* Ensure items don't get too small */
+    padding: 20px;
+    background-color: #f9f9f9; /* Slight background color to distinguish the items */
+    border-radius: 8px; /* Add rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Add shadow for better visibility */
+    opacity: 0; /* Hidden by default */
+    transform: translateY(50px); /* Start off-screen */
+    transition: box-shadow 0.3s ease, transform 0.5s ease; /* Transition for hover only */
+}
+
+/* Hover Effect */
+.feature-item:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Enhance shadow on hover */
+}
+
+
+
+/* Feature item icon */
+.feature-icon {
+    font-size: 3rem; /* Increased icon size for better visibility */
+    color: #007bff; /* Highlighted icon color */
+    flex-shrink: 0; /* Prevent icon from shrinking */
+}
+
+.feature-icon {
+    color: #FF5722; /* Set the color to match the button */
+}
+
+/* Icon Hover Effect */
+.feature-icon:hover {
+    color: #E64A19; /* Slightly darker on hover */
+}
+
+/* Feature title */
+.feature-title {
+    font-size: 1.6rem; /* Increase title font size */
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Feature description */
+.feature-description {
+    font-size: 1.2rem; /* Increase description text size */
+    color: #555;
+    line-height: 1.5;
+    margin-left: 10px; /* Move the description to the right */
+}
+
+/* Scroll animation */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+/* Apply animation on scroll */
+.feature-item.in-view {
+    animation: fadeInUp 0.5s forwards;
+    opacity: 1; /* Visible when in view */
+    transform: translateY(0); /* Move to normal position */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .feature-item {
+        flex: 1 1 calc(50% - 40px); /* 2 columns on medium screens */
+    }
+
+    .feature-title {
+        font-size: 1.4rem;
+    }
+
+    .feature-description {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .feature-item {
+        flex: 1 1 calc(100% - 40px); /* Stack items on small screens with spacing */
+    }
+
+    .feature-title {
+        font-size: 1.2rem;
+    }
+
+    .feature-description {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .feature-icon {
+        font-size: 2.5rem; /* Slightly smaller icons for smaller screens */
+    }
+
+    .feature-title {
+        font-size: 1.1rem; /* Adjust title font size */
+    }
+
+    .feature-description {
+        font-size: 0.9rem; /* Adjust description font size */
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Secttion 4*/
+
+
+
+/* Styling for the labels */
+
+#bookingForm{
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.form-group label {
+    font-weight: bold;
+    font-size: 26px;
+    margin-bottom: 5px;
+    display: block;
+    
+}
+
+.title-section4{
+    margin-top: 50px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+    font-weight: bold;
+    white-space: nowrap; /* Ensures the title stays in one line */
+}
+
+/* Adjust the width of the selects and inputs */
+.custom-select {
+    width: 380px; /* Increased width for larger selects */
+    font-size: 16px; /* Larger font size */
+    padding: 12px; /* Slightly reduced padding */
+    border: 1px solid #dfdeded3;
+    border-radius: 5px;
+    box-shadow: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Reduce the gap between form elements */
+.d-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px; /* Reduced gap between the form elements */
+}
+
+/* Submit Button Styling */
+#submit-btn.custom-submit-btn {
+    font-size: 0.95rem; /* Slightly smaller font size */
+    padding: 16px 28px; /* Slightly reduced padding */
+    margin-top: -5px; /* Move the button up */
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: uppercase;
+    background-color: #FF5722;
+    border: 2px solid #FF5722;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Hover Effect */
+#submit-btn.custom-submit-btn:hover {
+    background-color: #E64A19; /* Slightly darker on hover */
+    transform: scale(1.05);
+    border-color: #E64A19;
+}
+
+/* Focus Effect */
+#submit-btn.custom-submit-btn:focus {
+    outline: none;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+    #submit-btn.custom-submit-btn {
+        font-size: 1rem; /* Slightly bigger on larger screens */
+        padding: 10px 22px;
+    }
+}
+
+@media (max-width: 576px) {
+    #submit-btn.custom-submit-btn {
+        font-size: 0.85rem; /* Slightly smaller on smaller screens */
+        padding: 5px 12px;
+    }
+}
+
+
+/* Center the button */
+.d-flex.justify-content-center {
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Scroll animation */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Apply animation on scroll */
+.car-booking-section.in-view {
+    animation: fadeInUp 0.5s forwards;
+    opacity: 1; /* Visible when in view */
+    transform: translateY(0); /* Move to normal position */
+}
+
+/* Default hidden state for scroll animation */
+.car-booking-section {
+    opacity: 0; /* Hidden by default */
+    transform: translateY(50px); /* Start off-screen */
+    transition: opacity 0.5s ease, transform 0.5s ease; /* Smooth transition */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    /* Stack inputs vertically on smaller screens */
+    .d-flex {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .custom-select {
+        width: 100%; /* Full width for smaller devices */
+    }
+}
+
+
+
+
+
+
+
+
+/* Footer Styling */
+.custom-footer {
+    background-color: #d6dadd;
+    padding: 20px 0;
+    width: 100%;
+    clear: both; /* Ensures footer clears floated elements */
+    position: relative;
+    z-index: 10;
+}
+
+.text-center p {
+    font-size: 15.5px;
+}
+
+main {
+    flex: 1; /* Allows the main content to grow and push footer down */
+}
+
+p strong {
+    font-weight: bold; /* Ensures all <strong> elements have consistent bold weight */
+}
+
+.aa {
+    margin-top: -1px;
+}
+
+/* Styling for Social Icons in Footer */
+.custom-social-icon {
+    transition: color 0.3s ease, background-color 0.3s ease; /* Smooth hover effect */
+    border: 1px solid transparent; /* Ensure border color transition */
+    padding: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 5px;
+}
+
+.custom-social-icon:hover {
+    color: #ffffff !important; /* Change icon color to white */
+    background-color: #FF5722 !important; /* Change background color on hover */
+    border-color: #FF5722 !important; /* Match border color on hover */
+}
+
+/* Custom styling for social media buttons */
+.custom-social-icon i {
+    font-size: 1.2rem; /* Adjust icon size */
+}
+
+
+
+
+
+
+/* Sign Page */
+
+
+#sign {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Full height of the viewport */
+    margin: 0;
+}
+.form-container {
+    width: 100%;
+    max-width: 400px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+.toggle-btn {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    background: #FF5722; /* Updated color */
+}
+.toggle-btn button {
+    color: white;
+    background: none;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.toggle-btn button.active {
+    background: #E64A19; /* A darker shade for the active button */
+}
+.form-wrapper {
+    padding: 20px;
+    transition: transform 0.5s ease-in-out;
+}
+.form-wrapper.sign-up {
+    transform: translateX(-100%);
+}
+
+#sign .btn{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    background: #FF5722; /* Updated color */
+border: #d84315;
+}
+
+
+.position-relative {
+    position: relative;
+}
+.toggle-password {
+    position: absolute;
+    top: 75%;
+    right: 10px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #aaa;
+}
+.toggle-password:hover {
+    color: #FF5722;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Cars Page */
+
+
+.menu-section .card {
+    width: 100%;
+    max-width: 350px !important;
+    min-height: 400px; /* Adjust as needed */
+
+    margin: 0 auto;
+}
+
+
+.menu-section .card-img-top {
+    width: 100%; 
+    height: 200px; 
+    object-fit: cover; 
+}
+
+.card-title{
+    font-weight: bold;
+}
+
+.menu-section .custom-filter-btn {
+    background-color: #FF5722 !important;
+    color: white !important;
+    border: none !important;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.menu-section .custom-filter-btn:hover {
+    background-color: #d84315 !important;
+    transform: scale(1.05);
+    color: white !important;
+}
+
+
+.custom-rent-btn {
+    background-color: #FF5722; /* Same color as filter buttons */
+    color: white; /* Text color */
+    border: none; /* Removes border */
+    transition: background-color 0.2s ease, transform 0.2s ease; /* Smooth hover effect */
+}
+
+.custom-rent-btn:hover {
+    background-color: #d84315; /* Darker shade on hover */
+    transform: scale(1.05); /* Slight zoom effect on hover */
+    color: white; /* Ensure text remains white on hover */
+}
+
+
+/* Adjust container and card layout for different screen sizes */
+@media (max-width: 1200px) {
+    .menu-section .row {
+        gap: 20px; /* Reduce the gap between cards for medium screens */
+    }
+}
+
+@media (max-width: 992px) {
+    .menu-section .card-item {
+        flex: 0 0 calc(50% - 20px); /* Two cards per row */
+        max-width: calc(50% - 20px);
+    }
+}
+
+@media (max-width: 768px) {
+    .menu-section .card-item {
+        flex: 0 0 calc(100% - 20px); /* One card per row */
+        max-width: calc(100% - 20px);
+    }
+    .menu-section .custom-filter-btn {
+        font-size: 0.9rem; /* Adjust button text size */
+        padding: 10px 15px; /* Adjust button padding */
+    }
+}
+
+@media (max-width: 576px) {
+    .menu-section .card {
+        margin-bottom: 20px; /* Add spacing between stacked cards */
+    }
+
+    .menu-section .card-img-top {
+        height: 180px; /* Adjust image height for smaller screens */
+    }
+
+    .menu-section h2 {
+        font-size: 1.5rem; /* Reduce heading size */
+    }
+
+    .menu-section .custom-filter-btn {
+        padding: 8px 12px; /* Compact button size for smaller screens */
+    }
+
+    .menu-section .custom-rent-btn {
+        font-size: 0.9rem; /* Adjust rent button size */
+        padding: 8px 15px; /* Adjust padding for smaller screens */
+    }
+}
+
+
+
+
+
+
+/* Contact Us */
+
+
+.contact-section {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    color: #333;
+    margin-bottom: -25px;
+}
+
+#ContactForm{
+    background-color: white;
+    padding-bottom: 25px;
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#ContactForm label{
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+#msg{
+    width: 500px;
+}
+.contact-section h2 {
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #333;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.contact-section p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.contact-input {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.contact-input:focus {
+    border-color: #ff5722;
+    box-shadow: 0 4px 10px rgba(255, 87, 34, 0.2);
+    outline: none;
+}
+
+.contact-submit-btn {
+    background-color: #f04f1e;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.contact-submit-btn:hover {
+    background-color: #f04f1e;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(255, 87, 34, 0.3);
+}
+
+.contact-info {
+    background-color: #f15626;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info h5 {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
+.contact-info p {
+    font-size: 1.1rem;
+    margin: 10px 0;
+    color: #f9f9f9;
+}
+
+.social-btn {
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+    background-color: white;
+    color: #ff5722;
+    border-color: #ff5722;
+    box-shadow: 0 4px 10px rgba(255, 87, 34, 0.3);
+}
+
+
+
+
+/* Payment */
+
+.payment-section {
+    background-color: #f8f9fa;
+    padding: 30px 0;
+}
+
+.payment-image {
+    object-fit: cover;
+    height: 100%;  /* Ensures the image fills the space without distortion */
+    max-height: 400px;  /* Keeps the image from growing too tall */
+    width: 100%; /* Fills the available width */
+}
+
+
+.payment-details {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.payment-option {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.payment-section .btn-primary {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #007bff;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.payment-section .btn-primary:hover {
+    background-color: #0056b3;
+}
+
+/* Ensuring layout does not shift */
+@media (min-width: 768px) {
+    .payment-section .row {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .payment-image-container {
+        flex: 0 0 45%; /* Keeps the image width fixed */
+    }
+
+    .payment-details {
+        flex: 1;
+    }
+}
+
+
+.car-details p {
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+
+
+
+
+
+    
+    
+    

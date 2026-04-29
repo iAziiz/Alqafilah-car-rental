@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cars</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Styles/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-light">
+            <div class="container">
+                <!-- Navbar Toggler -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+        
+                <!-- Logo -->
+                <a class="navbar-brand d-flex align-items-center" id="navbarLogo" href="index.html">
+                    <img src="logo.png" alt="Logo">
+                </a>
+        
+                <!-- Navbar Links -->
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="leftItems">
+                        <li class="nav-item mx-lg-5 text-center">
+                            <a class="nav-link active" href="#">
+                                <i class="fas fa-home d-block"></i>
+                                Home
+                            </a>
+                        </li>
+                        <li class="nav-item mx-lg-5 text-center">
+                            <a class="nav-link" href="index.html#book">
+                                <i class="fas fa-book d-block"></i>
+                                Book
+                            </a>
+                        </li>
+                    </ul>
+        
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0" id="rightItems">
+                        <li class="nav-item mx-lg-5 text-center">
+                            <a class="nav-link" href="Cars.html">
+                                <i class="fas fa-car d-block"></i>
+                                Cars
+                            </a>
+                        </li>
+                        <li class="nav-item mx-lg-5 text-center">
+                            <a class="nav-link" href="Contact.html">
+                                <i class="fas fa-envelope d-block"></i>
+                                Contact Us
+                            </a>
+                        </li>
+                    </ul>
+        
+                    <!-- Sign In Button -->
+                    <div class="button-container">
+                        <button class="custom-btn" type="button" onclick="window.location.href='sign.html'" >Sign In</button>
+                    </div>
+                    
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <section class="menu-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Car Rental Menu</h2>
+            
+            <!-- Filter Buttons -->
+            <div class="d-flex justify-content-center mb-4">
+                <button class="btn custom-filter-btn mx-2" data-filter="family">Family Cars</button>
+                <button class="btn custom-filter-btn mx-2" data-filter="sports">Sports Cars</button>
+                <button class="btn custom-filter-btn mx-2" data-filter="normal">Normal Cars</button>
+            </div>
+    
+            <!-- Cards -->
+            <div class="row g-4">
+                <!-- Family Cars -->
+                <div class="col-md-3 card-item family">
+                    <div class="card">
+                        <img src="./images/Cars/Toyota Fortuner.jpg" class="card-img-top" alt="Family Car 1">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Toyota Fortuner</h5>
+                            <p class="card-text">SAR 300/day</p>
+                            <a href="Payment.html">
+                                <a href="payment.html?car=Toyota Fortuner&price=SAR%20300/day&image=./images/Cars/Toyota Fortuner.jpg&modelYear=2019&color=White&transmission=Automatic&seats=5" class="btn custom-rent-btn">Rent</a>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 card-item family">
+                    <div class="card">
+                        <img src="./images/Cars/Honda CR-V.jpg" class="card-img-top" alt="Family Car 2">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Honda CR-V 2025</h5>
+                            <p class="card-text">SAR 250/day</p>
+                            <a href="payment.html?car=Honda%20CR-V%202025&price=SAR%20250/day&image=./images/Cars/Honda CR-V.jpg&modelYear=2025&color=Red&transmission=Automatic&seats=5" class="btn custom-rent-btn">Rent</a>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 card-item family">
+                    <div class="card">
+                        <img src="./images/Cars/Toyota Avanza 2021.jpg" class="card-img-top" alt="Family Car 3">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Toyota Avanza 2021</h5>
+                            <p class="card-text">SAR 350/day</p>
+                            <a href="payment.html?car=Toyota Avanza 2021&price=SAR%20350/day&image=./images/Cars/Toyota Avanza 2021.jpg&modelYear=2021&color=White&transmission=Automatic&seats=6" class="btn custom-rent-btn">Rent</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 card-item family">
+                    <div class="card">
+                        <img src="./images/Cars/Ford Expedition.jpg" class="card-img-top" alt="Family Car 4">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Ford Expedition 2024</h5>
+                            <p class="card-text">SAR 300/day</p>
+                            <a href="payment.html?car=Ford Expedition 2024&price=SAR%20300/day&image=./images/Cars/Ford Expedition.jpg&modelYear=2024&color=Black&transmission=Automatic&seats=6" class="btn custom-rent-btn">Rent</a>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- Sports Cars -->
+                <div class="col-md-3 card-item sports d-none">
+                    <div class="card">
+                        <img src="./images/Cars/GT500 2020.jpg" class="card-img-top" alt="Sports Car 1">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">GT500 2020</h5>
+                            <p class="card-text">SAR 350/day</p>
+                            <a href="payment.html?car=GT500 2020&price=SAR%20350/day&image=./images/Cars/GT500 2020.jpg&modelYear=2020&color=Blue&transmission=Automatic&seats=4" class="btn custom-rent-btn">Rent</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 card-item sports d-none">
+                    <div class="card">
+                        <img src="./images/Cars/2014 Dodge Challenger.jpg" class="card-img-top" alt="Sports Car 2">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Dodge Challenger 2014</h5>
+                            <p class="card-text">SAR 340/day</p>
+                            <a href="payment.html?car=Dodge Challenger 2014&price=SAR%20340/day&image=./images/Cars/2014 Dodge Challenger.jpg&modelYear=2014&color=Black&transmission=Automatic&seats=4" class="btn custom-rent-btn">Rent</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 card-item sports d-none">
+                    <div class="card">
+                        <img src="./images/Cars/Toyota Supra GR2020.jpg" class="card-img-top" alt="Sports Car 1">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Toyota Supra GR 2020</h5>
+                            <p class="card-text">SAR 390/day</p>
+                            <a href="payment.html?car=Toyota Supra GR 2020&price=SAR%20390/day&image=./images/Cars/Toyota Supra GR2020.jpg&modelYear=2020&color=Black&transmission=Automatic&seats=2" class="btn custom-rent-btn">Rent</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Normal Cars -->
+                <div class="col-md-3 card-item normal d-none">
+                    <div class="card">
+                        <img src="./images/Cars/Lexus iS350.jpg" class="card-img-top" alt="Normal Car 1">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Lexus iS350</h5>
+                            <p class="card-text">SAR 400/day</p>
+                            <a href="payment.html?car=Lexus iS350&price=SAR%20400/day&image=./images/Cars/Lexus iS350.jpg&modelYear=2023&color=White&transmission=Automatic&seats=4" class="btn custom-rent-btn">Rent</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 card-item normal d-none">
+                    <div class="card">
+                        <img src="./images/Cars/toyota corolla.jpg" class="card-img-top" alt="Normal Car 2">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Toyota corolla</h5>
+                            <p class="card-text">SAR 110/day</p>
+                            <a href="payment.html?car=Toyota corolla&price=SAR%20110/day&image=./images/Cars/toyota corolla.jpg&modelYear=2016&color=White&transmission=Automatic&seats=4" class="btn custom-rent-btn">Rent</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+
+
+    
+
+    <footer class="custom-footer mt-4">
+        <div class="container">
+            <!-- Upper Part -->
+            <div class="row text-center">
+                <div class="col-md-12">
+                    <p class="mb-2">
+                        <strong>Contact Us:</strong>
+                        <br>Email: AlQafilah@outlock.com | Phone: +123 456 7890
+                    </p>
+                    <div style="margin-bottom: -10px;">
+                        <a href="#" class="custom-social-icon btn btn-outline-dark btn-sm mx-1">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="custom-social-icon btn btn-outline-dark btn-sm mx-1">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="custom-social-icon btn btn-outline-dark btn-sm mx-1">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="custom-social-icon btn btn-outline-dark btn-sm mx-1">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <!-- Lower Part -->
+            <div class="row text-center">
+                <div class="col-md-12">
+                    <p class="mb-4 aa">&copy; 2024 Your Website. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="Scripts/Cars.js"></script>
+</body>
+</html>

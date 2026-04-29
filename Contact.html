@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- <link rel="stylesheet" href="Styles/sign.css"> -->
+    <link rel="stylesheet" href="Styles/style.css">
+
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-light">
+            <div class="container">
+                <!-- Navbar Toggler -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+        
+                <!-- Logo -->
+                <a class="navbar-brand d-flex align-items-center" id="navbarLogo" href="index.html">
+                    <img src="logo.png" alt="Logo">
+                </a>
+        
+                <!-- Navbar Links -->
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0" id="leftItems">
+                        <li class="nav-item mx-lg-5 text-center">
+                            <a class="nav-link active" href="#">
+                                <i class="fas fa-home d-block"></i>
+                                Home
+                            </a>
+                        </li>
+                        <li class="nav-item mx-lg-5 text-center">
+                            <a class="nav-link" href="index.html#book">
+                                <i class="fas fa-book d-block"></i>
+                                Book
+                            </a>
+                        </li>
+                    </ul>
+        
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0" id="rightItems">
+                        <li class="nav-item mx-lg-5 text-center">
+                            <a class="nav-link" href="Cars.html">
+                                <i class="fas fa-car d-block"></i>
+                                Cars
+                            </a>
+                        </li>
+                        <li class="nav-item mx-lg-5 text-center">
+                            <a class="nav-link" href="Contact.html">
+                                <i class="fas fa-envelope d-block"></i>
+                                Contact Us
+                            </a>
+                        </li>
+                    </ul>
+        
+                    <!-- Sign In Button -->
+                    <div class="button-container">
+                        <button class="custom-btn" type="button" onclick="window.location.href='sign.html'" >Sign In</button>
+                    </div>
+                    
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="contact-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Contact Us</h2>
+            <p class="text-center mb-5">We're here to assist you. Feel free to reach out to us anytime!</p>
+            
+            <div class="row">
+                <!-- Contact Form -->
+                <div class="col-md-6 mb-4">
+                    <form id="ContactForm" action="https://formsubmit.co/azooz4xx@gmail.com" method="POST">
+                        <div class="mb-4">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input naem='name' type="text" class="form-control contact-input" id="name" placeholder="Your Name">
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input name="email" type="email" class="form-control contact-input" id="email" placeholder="Your Email">
+                        </div>
+                        <div class="mb-4">
+                            <label id='msg' for="message" class="form-label">Message</label>
+                            <textarea name="message" class="form-control contact-input" id="message" rows="5" placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn contact-submit-btn w-100">Send Message</button>
+                    </form>
+                </div>
+    
+                <!-- Contact Info -->
+                <div class="col-md-6">
+                    <div class="contact-info p-4 rounded">
+                        <h5 class="mb-4">Get In Touch</h5>
+                        <p><i class="fas fa-envelope me-2"></i> AlQafilah@outlock.com</p>
+                        <p><i class="fas fa-phone-alt me-2"></i> +123 456 7890</p>
+                        <p><i class="fas fa-map-marker-alt me-2"></i> 1234 Street Name, City, Country</p>
+                        <div class="social-icons mt-4">
+                            <a href="#" class="btn btn-outline-light social-btn me-2"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="btn btn-outline-light social-btn me-2"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="btn btn-outline-light social-btn me-2"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="btn btn-outline-light social-btn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    
+
+
+
+    <footer class="custom-footer mt-4">
+        <div class="container">
+            <!-- Upper Part -->
+            <div class="row text-center">
+                <div class="col-md-12">
+                    <p class="mb-2">
+                        <strong>Contact Us:</strong>
+                        <br>Email: AlQafilah@outlock.com | Phone: +123 456 7890
+                    </p>
+                    <div style="margin-bottom: -10px;">
+                        <a href="#" class="custom-social-icon btn btn-outline-dark btn-sm mx-1">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="custom-social-icon btn btn-outline-dark btn-sm mx-1">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="custom-social-icon btn btn-outline-dark btn-sm mx-1">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="custom-social-icon btn btn-outline-dark btn-sm mx-1">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <!-- Lower Part -->
+            <div class="row text-center">
+                <div class="col-md-12">
+                    <p class="mb-4 aa">&copy; 2024 Your Website. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    
+
+    
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="Scripts/sign.js"></script>
+</body>
+</html>
